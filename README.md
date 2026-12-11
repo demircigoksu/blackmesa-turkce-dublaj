@@ -49,7 +49,7 @@ Yeni sürümü indirip `KUR.bat` dosyasını çalıştırın. Kurucu eski sürü
 
 Hazırlayan: Göksu Demirci. Proje sayfası: [goksudemirci.tech](https://goksudemirci.tech/#black-mesa-turkce-dublaj)
 
-Diğer indirme yerleri: Nexus Mods ve ModDB (bağlantılar yayınlandıktan sonra eklenecek)
+Diğer indirme yerleri: [Nexus Mods](https://www.nexusmods.com/blackmesa/mods/59) ve [ModDB](https://www.moddb.com/games/black-mesa/addons/black-mesa-turkish-ai-voice-dub-turkce-dublaj)
 
 Aynı yöntemle hazırlanan diğer dublaj: [Vampire: The Masquerade - Bloodlines Türkçe Dublaj](https://github.com/demircigoksu/vtmb-turkce-dublaj)
 

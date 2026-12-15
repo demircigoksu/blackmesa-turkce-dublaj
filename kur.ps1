@@ -1,4 +1,4 @@
-# Black Mesa Turkce Dublaj kurucu (v1.0.0)
+# Black Mesa Turkce Dublaj kurucu (v1.0.1)
 # Kullanim: KUR.bat (oyun klasorunu kendisi bulur) ya da: powershell -File kur.ps1 [-Oyun "D:\...\Black Mesa"] [-Kaldir]
 # Dublaj, oyunun kendi eklenti klasorune (bms\custom\turkce_dublaj) kurulur. Oyunun hicbir dosyasi degistirilmez.
 param([string]$Oyun = "", [switch]$Kaldir)

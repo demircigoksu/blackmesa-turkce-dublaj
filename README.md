@@ -4,7 +4,7 @@ Black Mesa (2020) için yapay zekâ ile hazırlanmış, gayriresmî Türkçe dub
 
 ## İçerik
 
-- Oyundaki 2.764 konuşma satırının 2.726'sı Türkçe seslendirildi.
+- Oyundaki 2.764 konuşma satırının 2.739'u Türkçe seslendirildi.
 - Her karakterin sesi, oyundaki kendi kayıtlarından örnek alınarak klonlandı.
 - Satırın duygusu (öfke, korku, panik, fısıltı) orijinal kayıttan ölçülüp Türkçe söyleyişe taşındı.
 - Tesis anonsları (VOX) orijinaldeki kadın sesiyle, anonsun başındaki ve sonundaki sinyal sesleri korunarak seslendirildi.
@@ -38,6 +38,7 @@ Yeni sürümü indirip `KUR.bat` dosyasını çalıştırın. Kurucu eski sürü
 
 ## Sürümler
 
+- **v1.0.1:** Güvenlik amirinin telsiz konuşmaları (9 satır) artık telsiz efektli: dar bant ses, bip ve cızırtı. 5'i kendi orijinal telsiz kaydından yeniden klonlandı. İngilizce kalan 13 konuşma satırı (telsiz, acil durum anonsları, kadın bilim insanı) da Türkçe seslendirildi.
 - **v1.0.0:** İlk sürüm.
 
 ## Nasıl yapıldı

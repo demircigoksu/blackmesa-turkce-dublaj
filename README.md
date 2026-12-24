@@ -38,12 +38,13 @@ Yeni sürümü indirip `KUR.bat` dosyasını çalıştırın. Kurucu eski sürü
 
 ## Sürümler
 
+- **v1.1.0:** 2.081 satır yeni bir ses yöntemiyle baştan seslendirildi. Sesler karakterlerin orijinaline daha çok benziyor, ses tonu orijinale daha yakın ve Türkçe söyleyiş daha doğal. Yeni hali daha iyi olmayan satırlarda önceki ses korundu.
 - **v1.0.1:** Güvenlik amirinin telsiz konuşmaları (9 satır) artık telsiz efektli: dar bant ses, bip ve cızırtı. 5'i kendi orijinal telsiz kaydından yeniden klonlandı. İngilizce kalan 13 konuşma satırı (telsiz, acil durum anonsları, kadın bilim insanı) da Türkçe seslendirildi.
 - **v1.0.0:** İlk sürüm.
 
 ## Nasıl yapıldı
 
-- Ses klonlama ve seslendirme: Chatterbox (çok dilli) ve ses dönüştürme
+- Ses klonlama ve seslendirme: VoxCPM2 (v1.1.0'dan itibaren), Chatterbox (çok dilli) ve ses dönüştürme
 - Duygu ölçümü: emotion2vec
 - Kalite kontrolü: Whisper (yazıya dökme), wav2vec2 (cinsiyet), SQUIM (doğallık)
 - Anons ve telsiz efektleri: orijinal kayıttan ses rengi eşleme, sinyal seslerinin tespiti ve aktarımı
